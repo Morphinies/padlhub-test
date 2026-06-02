@@ -70,8 +70,6 @@ export function TrainingCard({ training }: TrainingCardProps) {
       <div className={styles.body}>
         <div className={styles.top}>
           <div className={styles.main}>
-            <h2 className={styles.title}>{training.title}</h2>
-
             <div className={styles.meta}>
               <div className={styles.metaRow}>
                 <CalendarIcon />
