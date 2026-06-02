@@ -1,6 +1,7 @@
 "use client";
 
 import { create } from "zustand";
+import { getTodayDateKey } from "@schedule/utils/date";
 
 const PAGE_SIZE = 10;
 
@@ -27,7 +28,7 @@ interface ScheduleState {
 }
 
 export const useScheduleStore = create<ScheduleState>((set) => ({
-  selectedDate: "2026-06-01",
+  selectedDate: getTodayDateKey(),
   selectedStation: ALL_STATIONS,
   selectedTime: ANY_TIME,
   selectedTrainers: [],
@@ -45,7 +46,7 @@ export const useScheduleStore = create<ScheduleState>((set) => ({
     set((state) => ({ visibleCount: state.visibleCount + PAGE_SIZE })),
   reset: () =>
     set({
-      selectedDate: "2026-06-01",
+      selectedDate: getTodayDateKey(),
       selectedStation: ALL_STATIONS,
       selectedTime: ANY_TIME,
       selectedTrainers: [],

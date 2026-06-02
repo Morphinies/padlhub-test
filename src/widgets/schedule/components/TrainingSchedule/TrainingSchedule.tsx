@@ -17,6 +17,7 @@ import type {
   ScheduleDate,
   Training,
 } from "@schedule/types/training";
+import { getTodayDateKey } from "@schedule/utils/date";
 import styles from "./TrainingSchedule.module.scss";
 
 const FIRST_TRIAL_DIRECTION_ID = 3108;
@@ -252,14 +253,12 @@ function getQueryState() {
     selectedTime?: string;
     selectedTrainers?: string[];
   } = {};
-  const selectedDate = params.get("4lGIgL_date");
+  const selectedDate = params.get("4lGIgL_date") ?? getTodayDateKey();
   const selectedStation = params.get("4lGIgL_studioId");
   const selectedTime = params.get("4lGIgL_time");
   const selectedTrainers = params.getAll("4lGIgL_trainers");
 
-  if (selectedDate) {
-    state.selectedDate = selectedDate;
-  }
+  state.selectedDate = selectedDate;
 
   if (selectedStation) {
     state.selectedStation = selectedStation;
