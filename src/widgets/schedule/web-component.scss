@@ -1,0 +1,144 @@
+@font-face {
+  font-display: swap;
+  font-family: "RFDewi";
+  font-style: normal;
+  font-weight: 800;
+  src:
+    url("../../shared/assets/fonts/RFDewi/RFDewi-Ultrabold.woff")
+      format("woff"),
+    url("../../shared/assets/fonts/RFDewi/RFDewi-Ultrabold.ttf")
+      format("truetype");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "RFDewiExpanded";
+  font-style: normal;
+  font-weight: 800;
+  src:
+    url("../../shared/assets/fonts/RFDewi/RFDewiExpanded-Ultrabold.woff")
+      format("woff"),
+    url("../../shared/assets/fonts/RFDewi/RFDewiExpanded-Ultrabold.ttf")
+      format("truetype");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "RFDewiExpanded";
+  font-style: italic;
+  font-weight: 800;
+  src:
+    url("../../shared/assets/fonts/RFDewi/RFDewiExpanded-UltraboldItalic.woff")
+      format("woff"),
+    url("../../shared/assets/fonts/RFDewi/RFDewiExpanded-UltraboldItalic.ttf")
+      format("truetype");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Source Code Pro";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../../shared/assets/fonts/SCP/SourceCodePro-Regular.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Source Code Pro";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../../shared/assets/fonts/SCP/SourceCodePro-Medium.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Source Code Pro";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../../shared/assets/fonts/SCP/SourceCodePro-Bold.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Source Code Pro";
+  font-style: normal;
+  font-weight: 900;
+  src: url("../../shared/assets/fonts/SCP/SourceCodePro-Black.ttf")
+    format("truetype");
+}
+
+padlhub-schedule-widget {
+  --color-bg: #f7f7f4;
+  --color-surface: #ffffff;
+  --color-text: #1a1a1a;
+  --color-muted: #686865;
+  --color-border: #e3e3de;
+  --color-soft: #f1f1ed;
+  --color-primary: #7353d9;
+  --color-primary-dark: #5b3fb5;
+  --color-success-bg: #e7f6e7;
+  --color-success-text: #176b2c;
+  --color-danger: #dc2626;
+  --color-warning: #d97706;
+  --t-headline-font: "RFDewi", "Source Code Pro", Arial, sans-serif;
+  --t-text-font: "Source Code Pro", Arial, sans-serif;
+  --t-button-font: "RFDewiExpanded", "RFDewi", "Source Code Pro", Arial,
+    sans-serif;
+  --font-main: var(--t-text-font);
+
+  background: var(--color-bg);
+  color: var(--color-text);
+  display: block;
+  font-family: var(--font-main);
+  font-weight: 500;
+  max-width: 100%;
+  min-height: 100dvh;
+}
+
+padlhub-schedule-widget,
+padlhub-schedule-widget *,
+padlhub-schedule-widget *::before,
+padlhub-schedule-widget *::after {
+  box-sizing: border-box;
+}
+
+padlhub-schedule-widget h1,
+padlhub-schedule-widget h2,
+padlhub-schedule-widget h3,
+padlhub-schedule-widget h4,
+padlhub-schedule-widget h5,
+padlhub-schedule-widget h6 {
+  font-family: var(--t-headline-font);
+  font-weight: 800;
+}
+
+padlhub-schedule-widget button,
+padlhub-schedule-widget select {
+  font: inherit;
+}
+
+padlhub-schedule-widget button {
+  cursor: pointer;
+  font-family: var(--t-button-font);
+  font-style: italic;
+  font-weight: 800;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+padlhub-schedule-widget select {
+  font-family: var(--t-headline-font);
+  font-weight: 800;
+}
+
+padlhub-schedule-widget a,
+padlhub-schedule-widget button,
+padlhub-schedule-widget input,
+padlhub-schedule-widget select,
+padlhub-schedule-widget textarea,
+padlhub-schedule-widget [role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}

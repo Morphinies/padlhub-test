@@ -1,0 +1,115 @@
+.dates {
+  margin: 0 0 8px;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: 14px;
+  scrollbar-color: #c9c9c3 transparent;
+  scrollbar-width: thin;
+  width: 100%;
+
+  &::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #c9c9c3;
+    border-radius: 999px;
+  }
+}
+
+.track {
+  display: flex;
+  gap: 12px;
+  min-width: 100%;
+  width: max-content;
+}
+
+.dateItem {
+  align-items: center;
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 48px;
+}
+
+.weekday {
+  color: #bdbdbd;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.button {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  display: block;
+  padding: 0;
+  width: 100%;
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.button:disabled .badge,
+.badgeDisabled {
+  opacity: 0.45;
+}
+
+.button:disabled .day,
+.dayDisabled {
+  opacity: 0.8;
+}
+
+.badge {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+  min-width: max-content;
+  width: 100%;
+}
+
+.badgeActive {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px rgba(115, 83, 217, 0.15);
+}
+
+.month {
+  background: var(--color-text);
+  color: #fff;
+  display: block;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  padding: 3px 8px;
+  text-align: center;
+}
+
+.day {
+  background: #fff;
+  color: var(--color-text);
+  display: block;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 1;
+  padding: 6px 8px;
+  text-align: center;
+}
+
+.dayActive {
+  background: var(--color-primary);
+  color: #fff;
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "bundleName": "padlhub-schedule-widget",
+    "distName": "schedule",
+    "entry": "src/widgets/schedule/web-component.tsx",
+    "globalName": "PadlhubScheduleWidgetBundle",
+    "tagName": "padlhub-schedule-widget"
+  }
+]

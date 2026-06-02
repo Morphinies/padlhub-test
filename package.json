@@ -1,0 +1,26 @@
+{
+  "name": "padlhub-test",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "vite --config vite.widget.config.ts",
+    "build": "npm run build:widget",
+    "build:widget": "node scripts/build-widgets.mjs",
+    "preview": "vite preview --config vite.widget.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "sass": "1.89.0",
+    "zustand": "5.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.29",
+    "@types/react": "19.0.12",
+    "@types/react-dom": "19.0.4",
+    "@vitejs/plugin-react": "^6.0.2",
+    "typescript": "5.8.3",
+    "vite": "^8.0.16"
+  }
+}
